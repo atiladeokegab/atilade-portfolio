@@ -9,7 +9,7 @@ brandIcon:
 category: "hackathon"
 hackathonName: "Reality Check Hackathon"
 displayDate: "November 2026"
-priority: 1
+priority: 2
 githubUrl: "https://github.com/FHL-08/reality_check_brain"
 ---
 
